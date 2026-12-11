@@ -1,11 +1,11 @@
 {
-  "sha": "02f4fdbbb2951e68fc3748495bd546cdc1e75c11",
+  "sha": "ae86eefee1dcc2d00b35b3c15fb53986a2049106",
   "digests": {
-    "back": "sha256:f5e40e79e3c83ed21ceebc444187121a82c99bcec8c78884e5ddc83ef6e282dd",
-    "front": "sha256:be023fc1a06a4b3f090c0e60cba19f682c2ef3670868ebaf5b0b05d8ef2a2387",
-    "worker": "sha256:092e9548713f89e39b53812aa99130a9674e662370289d5f911c73ef649db406",
-    "macro-runner": "sha256:9dcfacf5d8fd4d7cd9f9caf0719aa263d3d68ff9cb7eba4482b4dde2eceee806"
+    "back": "sha256:4841b2eadcf2bcfa1fb0b4332dd024d16ed1c891689ec31bcef9be660c98f1b8",
+    "front": "sha256:6bc2a8002a80359526260b212b269b7bb9249b8c4a0745c4c3ab2216f64c4b98",
+    "worker": "sha256:deb3358859e6037cfc2e7c705378d43fdf1684eedb55221ff139d1622a9b3339",
+    "macro-runner": "sha256:82e29671c744818555bdef6014e9549659c9df847e91b5faae49c819fc9ee4d4"
   },
-  "deployed_at": "2026-12-10T12:32:02Z",
+  "deployed_at": "2026-12-11T07:37:32Z",
   "by": "watcher"
 }
