@@ -1,11 +1,14 @@
 {
   "sha": "000bdbc69f9c155cf195b98c46020943072a716f",
   "digests": {
-    "back": "sha256:faf91e58d3ef7606cd709f738aa669ef40933ca975e8551bcbbf471be23c1b10",
-    "front": "sha256:0a1a60b21a3621eaae4779a71296a5d4e20adc00c3483d699813b2eda4e331b0",
-    "worker": "sha256:bd9cc859c77ad5b886f110f9ee62d37779c127fc838aa74b6d4a93ebaeadc0c6",
-    "macro-runner": "sha256:2c73510df2d918c19fca20613e2efec85fb6d5d19a877508796ed550c1d6c062"
+    "back": "sha256:7e9271bc3463274df41d831e824f937ebb6d15ddd90b2b8300d0f713187366ea",
+    "front": "sha256:49fb2e09554116770d08dd272300b7a04aa986f2e9f3d9a2c34c8901daf84120",
+    "worker": "sha256:3af2f9f2265059b67f40cb24e2cdec69626518df047b4b649b98b1bd21eff4d0",
+    "macro-runner": "sha256:1e8c6363acf7563e61ae0872d33077b675b4a05d71d60a9369a4e6ca6c5f16f2",
+    "java": "sha256:ad5e74a4183c24bfa1cb81c0c360d1b40187c8a25b0bc0ccafd0599d06050670",
+    "regcae-connector": "sha256:cbb659d73ced9cdb35adf2dfaa30f09495e67c0a7a5f9dc38a02e9e1203ef2fd",
+    "regcae-mock": "sha256:b2735567754dfa29988a9ca2ba3cb982b976aa79ba20552840104bcae9aedf66"
   },
-  "deployed_at": "2026-12-15T09:35:29Z",
-  "by": "watcher"
+  "deployed_at": "2026-12-15T11:52:42Z",
+  "by": "manual"
 }
