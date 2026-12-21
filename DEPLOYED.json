@@ -1,14 +1,14 @@
 {
-  "sha": "c007ad6292c5196d24628beae5f0852fcce0d32e",
+  "sha": "a8b784a948077f0bd1b5daeff0e9be0e4703cae3",
   "digests": {
-    "back": "sha256:448b21f37feef7c9a82143a8a55135203932356369d54a994a8a923db328c404",
-    "front": "sha256:8e4968bf13091c77d5f22a1d0c5852e705fa4279b4ca6c8ed844ec2abc0e98b2",
-    "worker": "sha256:3f6a07032acda3b76278b954b9525cf8cac6d0876d4ad733ad2c12630133c48a",
-    "macro-runner": "sha256:6c6fc2f2bc7057991a73c86d93219c183168fd5bdb3c4133c9b6636787d4ffff",
-    "java": "sha256:afd6d19e30c0ec5500c2e8de171f47203208c9b129568d2dedce31da3f3088aa",
-    "regcae-connector": "sha256:95bdac503d2e2908ce1bda113e2ecd730b7ffff7df7300df8f6ff42ba951740f",
-    "regcae-mock": "sha256:6aad22e0cfb7b58aecc985ef4cf575adadfd271df8e3bfc126cabd79c4377326"
+    "back": "sha256:1baee4f384293bad6c94041f7902576afada614aa80d65065e3e966afdc207fd",
+    "front": "sha256:2511213271a911ad596d04ea700cddd455fac862c4322d246d0590d56508e6a4",
+    "worker": "sha256:900ffb6daec68d2cd8c575d28a5baa19340942839af608a702ba7c2afbe14b32",
+    "macro-runner": "sha256:a5c81af5af39b1ff7607551de0e793f467df2fbc6ec042f2089c8195d7c0521b",
+    "java": "sha256:6555b37d424b9b242c649403fae6e82e16c02e31142be939983c8e69488bb9d5",
+    "regcae-connector": "sha256:413373e5b13545b5ede3aff237d8f6dd66d286d07625c3d26b527ae7f5b98086",
+    "regcae-mock": "sha256:1b4ee1beea026951d5271a6d72ef0b978349e847d9d6040d4dddcd1bc3863da1"
   },
-  "deployed_at": "2026-12-21T20:58:30Z",
+  "deployed_at": "2026-12-21T17:20:11Z",
   "by": "watcher"
 }
